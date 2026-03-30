@@ -1,0 +1,40 @@
+const OWNER = '@savahvfx';
+const BOT_NAME = 'SavahToolsBot';
+const BOT_USERNAME = '@SavahToolsBot';
+
+const STATES = {
+  IDLE: 'IDLE',
+  AWAIT_QR_INPUT: 'AWAIT_QR_INPUT',
+  AWAIT_BARCODE_INPUT: 'AWAIT_BARCODE_INPUT',
+  AWAIT_QR_READ_IMAGE: 'AWAIT_QR_READ_IMAGE',
+  AWAIT_BARCODE_READ_IMAGE: 'AWAIT_BARCODE_READ_IMAGE',
+  AWAIT_CURRENCY_FROM: 'AWAIT_CURRENCY_FROM',
+  AWAIT_CURRENCY_TO: 'AWAIT_CURRENCY_TO',
+  AWAIT_CURRENCY_AMOUNT: 'AWAIT_CURRENCY_AMOUNT',
+  AWAIT_CURRENCY_MULTI_FROM: 'AWAIT_CURRENCY_MULTI_FROM',
+  AWAIT_CURRENCY_MULTI_AMOUNT: 'AWAIT_CURRENCY_MULTI_AMOUNT',
+  AWAIT_TIMEZONE_QUERY: 'AWAIT_TIMEZONE_QUERY',
+  AWAIT_URL_SHORTEN: 'AWAIT_URL_SHORTEN',
+  AWAIT_URL_ALIAS: 'AWAIT_URL_ALIAS',
+  AWAIT_URL_STATS: 'AWAIT_URL_STATS',
+  AWAIT_FILE_CONVERT: 'AWAIT_FILE_CONVERT',
+};
+
+const EMOJIS = {
+  file: '📁',
+  qr: '🔲',
+  barcode: '▦',
+  currency: '💱',
+  timezone: '🌍',
+  url: '🔗',
+  home: '🏠',
+  help: '❓',
+  about: 'ℹ️',
+  back: '⬅️',
+  success: '✅',
+  error: '❌',
+  loading: '⏳',
+  warning: '⚠️',
+};
+
+module.exports = { OWNER, BOT_NAME, BOT_USERNAME, STATES, EMOJIS };
